@@ -9,9 +9,9 @@ const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720">
 <text x="37" y="221" font-family="DejaVu Sans" font-weight="bold" font-size="125" letter-spacing="-6" fill="#ffdb36">PG ROAST <tspan fill="#fff8df">v2</tspan></text>
 <text x="43" y="286" font-family="DejaVu Sans" font-size="43" font-weight="bold" fill="#fff8df">WHICH PATCHES MATTER?</text>
 <text x="43" y="345" font-family="DejaVu Sans" font-size="29" font-weight="bold" fill="#ffdb36">COMMITFEST TRIAGE · PRODUCTION BUGS</text>
-${portraits.map((p,i)=>`<image href="data:image/png;base64,${p}" x="${i*420}" y="365" width="440" height="330" preserveAspectRatio="xMidYMin meet"/>`).join('')}
+${portraits.map((p,i)=>`<image href="data:image/png;base64,${p}" x="${[0,325,820][i]}" y="365" width="${[390,650,470][i]}" height="${[306,340,330][i]}" preserveAspectRatio="xMidYMin meet"/>`).join('')}
 <rect x="0" y="671" width="1280" height="49" fill="#061018"/>
 <text x="43" y="704" font-family="DejaVu Sans" font-size="23" fill="#fff8df">Nik · Kirk · Andrey</text>
 <text x="1237" y="704" text-anchor="end" font-family="DejaVu Sans Mono" font-size="22" fill="#71da92">hacking.postgres.tv · 2026-11-25</text>
 </svg>`;
-await sharp(Buffer.from(svg)).png().toFile(new URL('../public/covers/2026-11-25-pg-roast-v2-designed.png',import.meta.url).pathname);
+await sharp(Buffer.from(svg)).png().toFile(new URL('../public/covers/2026-11-25-pg-roast-v2-refined.png',import.meta.url).pathname);
