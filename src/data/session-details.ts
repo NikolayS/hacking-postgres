@@ -2,6 +2,48 @@ import type { SessionDetail } from './types';
 
 // Caption-backed summaries unless an explicit source is provided; timecodes are never inferred.
 export const sessionDetails: Record<string, SessionDetail> = {
+  "UzmP2XNKG6w": {
+  "summary": "Nik Samokhvalov demonstrated PG Roast v2 to Kirk Wolak and Andrey Borodin: a local app for triaging CommitFest entries and their mailing-list discussions. The group discussed ranking bugs observed in production, showing concrete alternatives to proposals, and comparing model opinions. The next proposed deliverable is a frozen public snapshot for feedback, not an unattended system that sends reviews. This summary follows the session notes, which were prepared from auto-captions and have not yet been checked against the recording.",
+  "chapters": [],
+  "source": {
+    "label": "November 25 session notes #193 (unchecked auto-caption summary, not a verbatim transcript)",
+    "url": "https://github.com/NikolayS/postgres/issues/193"
+  },
+  "keyPoints": [
+    {
+      "title": "From objections to a ranked table",
+      "text": "The demo showed a shortlist, triage statuses, and per-entry analysis with CommitFest and mailing-list links. The notes describe a first pass over hundreds of entries; its counts and verdicts are provisional."
+    },
+    {
+      "title": "Prioritize bugs seen in production",
+      "text": "Andrey proposed giving more weight to bugs reported on real systems and separating bug fixes from features. The ranked table and its meaning matter more than polished generated prose."
+    },
+    {
+      "title": "Show alternatives and disagreements",
+      "text": "A null-sink COPY proposal prompted discussion of existing heap-checking tools. Proposed improvements include concrete workaround links, multiple model opinions, and a summary showing where they agree or disagree."
+    },
+    {
+      "title": "Publish a frozen snapshot first",
+      "text": "The proposed first public deliverable is a static snapshot of the shortlist, triage, and entry pages. It should remain stable for feedback, be labelled AI-prepared, and make upstream CommitFest links easy to find."
+    },
+    {
+      "title": "Keep communication human-owned",
+      "text": "The tool drafts; people decide what to send to authors or -hackers. Hosted multi-user features are a later direction, after feedback on the static snapshot."
+    }
+  ],
+  "actions": [
+    {
+      "owner": "Nik",
+      "task": "Publish a clearly labelled frozen dashboard snapshot and request committer feedback.",
+      "target": "Target in the notes: end of the session week; completion not verified."
+    },
+    {
+      "owner": "Kirk",
+      "task": "Support the proposed feedback thread on -hackers.",
+      "target": "After a human posts the proposal."
+    }
+  ]
+},
   "F9-oFC0H9Fg": {
   "summary": "Nik Samokhvalov, Kirk Wolak, and Andrey Borodin explored PG Roast: an adversarial reviewer that asks whether a Postgres proposal is worth accepting before examining its implementation. The call connected precedent-backed objections and practical testing with a curated CommitFest Shortlist, expert routing, and shorter human-owned mailing-list replies. The agreed pilot starts privately on Andrey’s own CommitFest patches. These are discussion notes and proposed work, not evidence that the complete system has shipped.",
   "chapters": [],

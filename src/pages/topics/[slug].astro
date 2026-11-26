@@ -12,7 +12,7 @@ const { topic } = Astro.props;
 const related = sessionsForTopic(sessions, topic.slug);
 ---
 
-<Layout title={`#${topic.name}`}>
+<Layout title={`#${topic.name}`} description={`${related.length} recorded Postgres hacking sessions about ${topic.name}. Explore discussions, patches, reviews, and follow-up work.`}>
   <section class="page-head"><div class="shell"><p class="eyebrow">postgres=# select * from sessions where topic = '{topic.slug}';</p><h1>#{topic.name}</h1><p class="lede">{related.length} related sessions.</p></div></section>
   <section class="section"><div class="shell"><div class="session-list">{related.map((session) => <SessionRow session={session} />)}</div></div></section>
 </Layout>
