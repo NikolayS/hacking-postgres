@@ -3,7 +3,7 @@ import type { Session } from './types';
 export const sessions: Session[] = [
   {
     date: '2026-11-25', title: 'PG Roast v2: CommitFest triage and production bugs', video: 'UzmP2XNKG6w',
-    cover: '/covers/2026-11-25-pg-roast-v2.jpg',
+    cover: '/covers/2026-11-25-pg-roast-v2-designed.png',
     topic: 'Demoing PG Roast v2, ranking CommitFest entries, and planning a frozen public snapshot for committer feedback.',
     // Source: dated session notes #193, based on unchecked auto-captions.
     line: 'Hacking process', confidence: 'direct', outcome: 'exploration',
