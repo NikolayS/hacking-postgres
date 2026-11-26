@@ -14,4 +14,4 @@ ${portraits.map((p,i)=>`<image href="data:image/png;base64,${p}" x="${[0,325,820
 <text x="43" y="704" font-family="DejaVu Sans" font-size="23" fill="#fff8df">Nik · Kirk · Andrey</text>
 <text x="1237" y="704" text-anchor="end" font-family="DejaVu Sans Mono" font-size="22" fill="#71da92">hacking.postgres.tv · 2026-11-25</text>
 </svg>`;
-await sharp(Buffer.from(svg)).png().toFile(new URL('../public/covers/2026-11-25-pg-roast-v2-refined.png',import.meta.url).pathname);
+await sharp(Buffer.from(svg)).png().toFile(new URL('../public/covers/2026-11-25-pg-roast-v2-smile.png',import.meta.url).pathname);
